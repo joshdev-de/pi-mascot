@@ -1,0 +1,25 @@
+{
+  "name": "pi-mascot",
+  "version": "0.1.0",
+  "description": "Seasonal pi mascot startup header.",
+  "private": true,
+  "license": "MIT",
+  "author": "joshdev-de",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joshdev-de/pi-mascot.git"
+  },
+  "homepage": "https://github.com/joshdev-de/pi-mascot#readme",
+  "bugs": {
+    "url": "https://github.com/joshdev-de/pi-mascot/issues"
+  },
+  "type": "module",
+  "keywords": ["pi-package"],
+  "pi": {
+    "extensions": ["./extensions/mascot.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  }
+}
